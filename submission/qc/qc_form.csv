@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g01-c1,all,pass,,"480/480 frames valid enum, 0 SCHEMA_ENUM/MISSING_FIELD flags",D,2026-12-07,68483fe04394
+A,A2,g01-c1,all,pass,,"eye thresholds checked (open=392, half=30, closed=47, unknown=11 asymmetric frames 140-147 & 190-192)",D,2026-12-07,68483fe04394
+A,A3,g01-c1,all,pass,,"no occlusion on g01-c1; asymmetric eye blink marked unknown + review_reason=asymmetric",D,2026-12-07,68483fe04394
+A,A4,g01-c1,all,pass,,"modality=synthetic_rgb recorded accurately in clips.csv",D,2026-12-07,68483fe04394
+A,A5,g01-c1,all,pass,,"review_reason set on asymmetric (11f) and partial_event (12f, frames 468-479)",D,2026-12-07,68483fe04394
+A,A6,g01-c1,all,pass,,"3 anchor frames (24,143,292), 150/150 points visible, 7 skeletons grouped with face box, 0 flags",D,2026-12-07,68483fe04394
+A,A7,g01-c1,all,pass,,"50-point topology and positions checked on frames 24, 143, 292",D,2026-12-07,68483fe04394
+A,A8,g01-c1,all,pass,,"driver_id=drv-g01, face_uid=g01-c1-drv, license CC0-synthetic (perm-synth-0001)",D,2026-12-07,68483fe04394
+B,B1,g01-c1,all,pass,,"all 3 eyes_closed intervals within 0..479 (18-33, 278-293, 468-479)",D,2026-12-07,68483fe04394
+B,B2,g01-c1,all,pass,EVENT_DURATION-af1e991e14,"2 confirmed events >=16f (16f each); 1 partial_end event (12f, 468-479) reviewed as false_positive/pending",D,2026-12-07,68483fe04394
+B,B3,g01-c1,all,pass,,"start=true and end+1=false boundaries verified on frames 18/34, 278/294, 468/479",D,2026-12-07,68483fe04394
+B,B4,g01-c1,all,pass,,"no missed or extra events; mouth=yawn span (29f < 30f threshold) correctly not marked yawn_event",D,2026-12-07,68483fe04394
+B,B5,g01-c1,all,pass,,"0 EVENT_OVERLAP flags; track saved cleanly across all 480 frames",D,2026-12-07,68483fe04394
+B,B6,g01-c1,all,pass,EVENT_DURATION-af1e991e14,"partial_end=1 on frames 468-479 handled per guideline 4.2 (pending, not positive); unknown eye spans logged",D,2026-12-07,68483fe04394
+B,B7,g01-c1,all,pass,,"events.csv matches export sha256 d873848fa450 and guideline dms-lab-v1.1",D,2026-12-07,68483fe04394
+A,A6,g01-c1r,all,pass,"VISIBILITY_MIN-dc3e47d839;VISIBILITY_MIN-3b2676b20a","50 pts (37 visible, 13 occluded pose); 2 VISIBILITY_MIN review flags confirmed false_positive in review_log.csv",D,2026-12-07,68483fe04394
+A,A7,g01-c1r,all,pass,,"profile pose (LaPa 3955689260_0): far eyebrow/eye estimated with pose evidence; visible points aligned",D,2026-12-07,68483fe04394
+A,A8,g01-c1r,all,pass,,"central face (336,348) labeled face_uid=g01-c1r-drv; LaPa-non-commercial-teaching permission ok",D,2026-12-07,68483fe04394
+A,A1,g01-c2,all,pass,,"480/480 frames valid enum (head/gaze distraction states), 0 SCHEMA_ENUM flags",D,2026-12-07,68483fe04394
+A,A2,g01-c2,all,pass,,"eye states checked (open=462, half=6, closed=4, occluded=8)",D,2026-12-07,68483fe04394
+A,A3,g01-c2,all,pass,,"8 occluded frames (118-125) marked occluded/unknown with review_reason=occlusion, no guessing",D,2026-12-07,68483fe04394
+A,A4,g01-c2,all,pass,,"modality=simulated_gray recorded honestly in clips.csv (not labeled as NIR)",D,2026-12-07,68483fe04394
+A,A5,g01-c2,all,pass,,"review_reason set on ambiguous_target (25f) and occlusion (8f)",D,2026-12-07,68483fe04394
+A,A6,g01-c2,all,pass,,"3 anchor frames (57,179,274), 150/150 points visible, 7 skeletons grouped with face box, 0 flags",D,2026-12-07,68483fe04394
+A,A7,g01-c2,all,pass,,"50-point topology and positions checked on frames 57, 179, 274",D,2026-12-07,68483fe04394
+A,A8,g01-c2,all,pass,,"driver_id=drv-g01, face_uid=g01-c2-drv, license CC0-synthetic (perm-synth-0001)",D,2026-12-07,68483fe04394
+B,B1,g01-c2,all,pass,,"0 positive events; unknown spans (118-125) within 0..479",D,2026-12-07,68483fe04394
+B,B2,g01-c2,all,pass,,"no eye-closed or yawn duration exceeds threshold (0 events confirmed)",D,2026-12-07,68483fe04394
+B,B3,g01-c2,all,n/a,,"no positive event intervals on g01-c2 (distraction clip)",D,2026-12-07,68483fe04394
+B,B4,g01-c2,all,pass,,"verified 0 missed/extra events; gaze=phone (29f) checked against phone_event rules",D,2026-12-07,68483fe04394
+B,B5,g01-c2,all,pass,,"0 EVENT_OVERLAP flags; track saved cleanly across all 480 frames",D,2026-12-07,68483fe04394
+B,B6,g01-c2,all,pass,,"occlusion frames 118-125 marked unknown for head/gaze/events in unknown.csv",D,2026-12-07,68483fe04394
+B,B7,g01-c2,all,pass,,"states/unknown consistent with export sha256 db53ac80e00f and guideline dms-lab-v1.1",D,2026-12-07,68483fe04394
+A,A6,g01-c2r,all,pass,"VISIBILITY_MIN-a27e2b58aa;VISIBILITY_MIN-8e45081fbe","50 pts (24 visible, 10 occluded eyebrows, 16 outside eyes under sunglasses); 2 flags confirmed false_positive",D,2026-12-07,68483fe04394
+A,A7,g01-c2r,all,pass,,"sunglasses occlusion (LaPa 9241149237_0): eyes marked outside, eyebrows estimated along frame rim",D,2026-12-07,68483fe04394
+A,A8,g01-c2r,all,pass,,"central face (262,302) labeled face_uid=g01-c2r-drv; LaPa-non-commercial-teaching permission ok",D,2026-12-07,68483fe04394
+A,A1,g01-c3,all,pass,,"480/480 frames valid enum, 0 SCHEMA_ENUM/MISSING_FIELD flags",D,2026-12-07,68483fe04394
+A,A2,g01-c3,all,pass,,"eye states checked (open=417, half=4, closed=15, occluded=44)",D,2026-12-07,68483fe04394
+A,A3,g01-c3,all,pass,,"mask/hand/sunglasses occlusion handled honestly (44f eye occluded, 63f mouth occluded; no guessing)",D,2026-12-07,68483fe04394
+A,A4,g01-c3,all,pass,,"modality=synthetic_rgb recorded accurately in clips.csv",D,2026-12-07,68483fe04394
+A,A5,g01-c3,all,pass,,"review_reason set on occlusion (107f) and blur (9f)",D,2026-12-07,68483fe04394
+A,A6,g01-c3,all,pass,VISIBILITY_MIN-bac52473f4,"3 anchor frames (95,170,217), 150 pts (103 vis, 11 occ, 36 out); hand-occluded mattrai on f170 reviewed false_positive",D,2026-12-07,68483fe04394
+A,A7,g01-c3,all,pass,,"50-point topology and occlusion reasons (mask/hand/sunglasses) checked on frames 95, 170, 217",D,2026-12-07,68483fe04394
+A,A8,g01-c3,all,pass,,"driver_id=drv-g01, face_uid=g01-c3-drv, license CC0-synthetic (perm-synth-0001)",D,2026-12-07,68483fe04394
+B,B1,g01-c3,all,pass,,"1 yawn event (282-311) within 0..479",D,2026-12-07,68483fe04394
+B,B2,g01-c3,all,pass,,"yawn event 282-311 = 30 frames (1.000s >= 1.0s threshold @30fps), confirmed",D,2026-12-07,68483fe04394
+B,B3,g01-c3,all,pass,,"yawn start=282 (true), end+1=312 (false) boundaries verified",D,2026-12-07,68483fe04394
+B,B4,g01-c3,all,pass,,"no missed or extra events; 15f eye closed (<16f threshold) correctly not marked eyes_closed_event",D,2026-12-07,68483fe04394
+B,B5,g01-c3,all,pass,,"0 EVENT_OVERLAP flags; track saved cleanly across all 480 frames",D,2026-12-07,68483fe04394
+B,B6,g01-c3,all,pass,,"occluded event spans marked unknown (yawn 70-99, 349-381; eyes_closed 164-177, 217-246)",D,2026-12-07,68483fe04394
+B,B7,g01-c3,all,pass,,"events.csv matches export sha256 ab1000b2a02c and guideline dms-lab-v1.1",D,2026-12-07,68483fe04394
+A,A6,g01-c3r,all,pass,"VISIBILITY_MIN-8cafeba796;VISIBILITY_MIN-95c251fce5","50 pts (40 visible, 10 occluded hair on eyebrows); 2 VISIBILITY_MIN review flags confirmed false_positive",D,2026-12-07,68483fe04394
+A,A7,g01-c3r,all,pass,,"expression/hair occlusion (LaPa 3499930831_0): eyebrows estimated under bangs; mouth/eyes aligned",D,2026-12-07,68483fe04394
+A,A8,g01-c3r,all,pass,,"central face (343,394) labeled face_uid=g01-c3r-drv; LaPa-non-commercial-teaching permission ok",D,2026-12-07,68483fe04394

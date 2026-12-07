@@ -1,0 +1,13 @@
+# QC input - luot after (sau khi review 8/8 flag va hoan tat overlap c1-r2 + phan xu bat dong)
+layers:
+  - {name: A_state_frames, sample_n: 1440, confirmed_errors: 0}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 0}
+  - {name: B_events, sample_n: 4, confirmed_errors: 0, critical_unresolved: 0}
+permission_ok: true
+guideline_ok: true
+coverage_ok: true
+reference_ok: true
+review_complete: true
+notes:
+  - "Luot after: 0 blocker, 0 error, 8/8 flag review da duoc xem va xac nhan false_positive co bang chung trong qc/review_log.csv."
+  - "Da hoan tat gan doc lap c1-r2 (Tuấn), chay compare --intersect -> qc/agreement.json va phan xu bat dong (3 frame 190-192, 13 diem visibility c1r, 41 diem toa do >5px)."

@@ -1,0 +1,13 @@
+# QC input - luot before (sau gan nhan lan 1, truoc khi hoan tat review & phan xu overlap)
+layers:
+  - {name: A_state_frames, sample_n: 1440, confirmed_errors: 0}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 0}
+  - {name: B_events, sample_n: 4, confirmed_errors: 0, critical_unresolved: 0}
+permission_ok: true
+guideline_ok: true
+coverage_ok: true
+reference_ok: false
+review_complete: false
+notes:
+  - "Luot before: 0 blocker, 0 error, 8 flag review (1 EVENT_DURATION, 7 VISIBILITY_MIN) chua duoc review."
+  - "Chua hoan tat gan doc lap c1-r2 va phan xu bat dong."
